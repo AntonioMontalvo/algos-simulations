@@ -1,0 +1,3 @@
+/* Minimal reset — just enough so the canvas fills the screen with no scrollbars */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { overflow: hidden; background: #12121A; }
